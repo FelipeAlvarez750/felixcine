@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FELIXCINE — Tu universo de cine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <!-- Estilos de Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Estilos de AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <!-- Iconos Lucide -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ─── CARGADOR ─── -->
+    <div id="loader">
+        <div class="loader-logo">FELIXCINE</div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+
+    <!-- DETENER EL SCROL -->
+    <button id="scrollTop" aria-label="Volver arriba">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- ─── BARRA DE NAVEGACION ─── -->
+    <nav id="navbar">
+        <div class="nav-logo">FELIXCINE</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#trending">Tendencias</a></li>
+            <li><a href="#featured">Destacado</a></li>
+            <li><a href="#series">Series</a></li>
+            <li><a href="#genres">Géneros</a></li>
+        </ul>
+        <button class="nav-cta">Empezar gratis</button>
+        <div class="hamburger" id="hamburger" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- ─── HEROE ─── -->
+    <section class="hero" id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-bg"></div>
+
+        <div class="hero-inner">
+            <div class="hero-layout">
+
+                <!-- TEXTO -->
+                <div class="hero-copy">
+                    <div class="hero-content">
+
+                        <div class="hero-eyebrow">
+                            <i data-lucide="trending-up" class="icon-sm"></i>
+                            Ahora en tendencia global
+                        </div>
+
+                        <h1 class="hero-title">
+                            VIVE EL <br>
+                            <span class="grad-word">CINE</span><br>
+                            SIN LÍMITES
+                        </h1>
+
+                        <p class="hero-desc">
+                            Miles de películas, series y documentales.
+                            Calidad 4K HDR, audio Dolby Atmos.
+                            Tu próxima obsesión te está esperando.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="#" class="btn-primary">
+                                <i data-lucide="play-circle"></i>
+                                Ver ahora
+                            </a>
+
+                            <a href="#trending" class="btn-outline">
+                                <i data-lucide="compass"></i>
+                                Explorar catálogo
+                            </a>
+                        </div>
+
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="12000">0</div>
+                                <div class="stat-label">Títulos</div>
+                            </div>
+
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="4">0</div>
+                                <div class="stat-label">Millones usuarios</div>
+                            </div>
+
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="98">0</div>
+                                <div class="stat-label">% Satisfacción</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- POSTERS -->
+                <div class="hero-posters">
+                    <div class="hero-visual">
+
+                        <div class="poster-stack">
+
+                            <!-- Cartel 1 -->
+                            <div class="poster-card poster-1">
+                                <div class="poster-bg"
+                                    style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)">
+                                    <i data-lucide="star" class="poster-icon"></i>
+                                </div>
+                            </div>
+
+                            <!-- Cartel 2 -->
+                            <div class="poster-card poster-2">
+                                <div class="poster-bg"
+                                    style="background:linear-gradient(135deg,#2d1b69,#11998e,#38ef7d)">
+                                    <i data-lucide="layers" class="poster-icon"></i>
+                                </div>
+                            </div>
+
+                            <!-- Cartel 3 -->
+                            <div class="poster-card poster-3">
+                                <div class="poster-bg" style="background:linear-gradient(135deg,#b92b27,#1565c0)">
+                                    <i data-lucide="zap" class="poster-icon"></i>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="glow-divider"></div>
+
+    <!-- ─── TENDENCIA ─── -->
+    <section class="trending" id="trending">
+        <div class="trending-header">
+            <div>
+                <div class="section-eyebrow">
+                    <i data-lucide="flame" class="icon-sm"></i> Esta semana
+                </div>
+                <h2 class="section-title">TENDENCIAS</h2>
+                <p class="section-subtitle">Lo más visto por nuestra comunidad ahora mismo.</p>
+            </div>
+            <a href="#" class="view-all">
+                Ver todo <i data-lucide="arrow-right" class="icon-sm"></i>
+            </a>
+        </div>
+        <!-- Tarjetas creadas con JS -->
+        <div class="movie-grid" id="movieGrid"></div>
+    </section>
+
+    <div class="glow-divider"></div>
+
+    <!-- ─── DESTACADO ─── -->
+    <section class="featured" id="featured">
+        <div data-aos="fade-up">
+            <div class="section-eyebrow">
+                <i data-lucide="award" class="icon-sm"></i> Película del mes
+            </div>
+        </div>
+        <div class="featured-inner">
+            <div data-aos="fade-right" data-aos-delay="100">
+                <div class="featured-poster">
+                    <div class="featured-poster-img" style="background:linear-gradient(135deg,#1a1a2e,#4a0404)">
+                        <i data-lucide="film" class="featured-icon"></i>
+                    </div>
+                </div>
+            </div>
+            <div data-aos="fade-left" data-aos-delay="200">
+                <div class="badge-row">
+                    <span class="badge badge-grad">
+                        <i data-lucide="star" class="icon-xs"></i> EDITOR'S PICK
+                    </span>
+                    <span class="badge badge-outline">Ciencia Ficción</span>
+                    <span class="badge badge-outline">2023</span>
+                </div>
+                <h2 class="featured-title">OPPENHEIMER</h2>
+                <p class="featured-desc">
+                    La historia del hombre que cambió el mundo para siempre.
+                    Christopher Nolan dirige esta épica historia real sobre el padre
+                    de la bomba atómica, un retrato íntimo y devastador del genio y la culpa.
+                </p>
+                <div class="rating-row">
+                    <div class="big-rating">8.9</div>
+                    <div>
+                        <div class="stars-row">
+                            <i data-lucide="star" class="star-icon filled"></i>
+                            <i data-lucide="star" class="star-icon filled"></i>
+                            <i data-lucide="star" class="star-icon filled"></i>
+                            <i data-lucide="star" class="star-icon filled"></i>
+                            <i data-lucide="star" class="star-icon half"></i>
+                        </div>
+                        <div class="rating-count">+ 2.4M valoraciones</div>
+                    </div>
+                </div>
+                <div class="meta-row">
+                    <div class="meta-item">
+                        <span class="meta-label"><i data-lucide="clock" class="icon-xs"></i> Duración</span>
+                        <span class="meta-value">3h 1min</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label"><i data-lucide="video" class="icon-xs"></i> Director</span>
+                        <span class="meta-value">C. Nolan</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label"><i data-lucide="calendar" class="icon-xs"></i> Año</span>
+                        <span class="meta-value">2023</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label"><i data-lucide="monitor" class="icon-xs"></i> Calidad</span>
+                        <span class="meta-value">4K HDR</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary">
+                        <i data-lucide="play-circle"></i> Ver película
+                    </a>
+                    <a href="#" class="btn-outline">
+                        <i data-lucide="plus"></i> Mi lista
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="glow-divider"></div>
+
+    <!-- ─── CARRUSEL DE SERIES ─── -->
+    <section class="carousel-section" id="series">
+        <div class="trending-header">
+            <div>
+                <div class="section-eyebrow">
+                    <i data-lucide="tv-2" class="icon-sm"></i> Episodios nuevos
+                </div>
+                <h2 class="section-title">SERIES DEL MOMENTO</h2>
+            </div>
+            <a href="#" class="view-all">
+                Ver todo <i data-lucide="arrow-right" class="icon-sm"></i>
+            </a>
+        </div>
+        <div class="swiper mySwiper" data-aos="fade-up">
+            <div class="swiper-wrapper" id="swiperWrapper"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <div class="glow-divider"></div>
+
+    <!-- ─── GENEROS ─── -->
+    <section class="genres" id="genres">
+        <div data-aos="fade-up">
+            <div class="section-eyebrow">
+                <i data-lucide="grid-3x3" class="icon-sm"></i> Explora por categoría
+            </div>
+            <h2 class="section-title">GÉNEROS</h2>
+            <p class="section-subtitle">Encuentra exactamente lo que buscas.</p>
+        </div>
+        <div class="genres-grid" data-aos="fade-up" data-aos-delay="100">
+            <div class="genre-card glow-card">
+                <i data-lucide="rocket" class="genre-icon-svg"></i>
+                <div class="genre-name">Ciencia Ficción</div>
+                <div class="genre-count">1,240 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="ghost" class="genre-icon-svg"></i>
+                <div class="genre-name">Terror</div>
+                <div class="genre-count">890 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="swords" class="genre-icon-svg"></i>
+                <div class="genre-name">Acción</div>
+                <div class="genre-count">2,100 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="heart" class="genre-icon-svg"></i>
+                <div class="genre-name">Romance</div>
+                <div class="genre-count">760 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="smile" class="genre-icon-svg"></i>
+                <div class="genre-name">Comedia</div>
+                <div class="genre-count">1,400 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="search" class="genre-icon-svg"></i>
+                <div class="genre-name">Thriller</div>
+                <div class="genre-count">980 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="theater" class="genre-icon-svg"></i>
+                <div class="genre-name">Drama</div>
+                <div class="genre-count">1,800 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="wand-2" class="genre-icon-svg"></i>
+                <div class="genre-name">Animación</div>
+                <div class="genre-count">640 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="camera" class="genre-icon-svg"></i>
+                <div class="genre-name">Documentales</div>
+                <div class="genre-count">500 títulos</div>
+            </div>
+            <div class="genre-card glow-card">
+                <i data-lucide="shield" class="genre-icon-svg"></i>
+                <div class="genre-name">Fantasía</div>
+                <div class="genre-count">720 títulos</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="glow-divider"></div>
+
+    <!-- ─── NEWSLETTER ─── -->
+    <section class="newsletter">
+        <div class="newsletter-inner" data-aos="fade-up">
+            <div class="section-eyebrow" style="justify-content:center;display:flex">
+                <i data-lucide="mail" class="icon-sm"></i> Mantente al día
+            </div>
+            <h2 class="newsletter-title">NUNCA TE PIERDAS<br>UN ESTRENO</h2>
+            <p class="newsletter-sub">
+                Recibe cada semana las novedades, recomendaciones personalizadas
+                y estrenos exclusivos directamente en tu bandeja.
+            </p>
+            <div class="newsletter-form">
+                <input class="newsletter-input" type="email" placeholder="tu@email.com" />
+                <button class="btn-primary">
+                    Suscribirme <i data-lucide="send"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="nav-logo">FELIXCINE</div>
+                <p class="footer-brand-desc">
+                    Tu plataforma de streaming favorita. Cine de autor,
+                    blockbusters y series originales en un solo lugar.
+                </p>
+                <div class="social-row">
+                    <a class="social-btn" href="#" aria-label="Twitter / X">
+                        <i data-lucide="twitter"></i>
+                    </a>
+                    <a class="social-btn" href="#" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+                    <a class="social-btn" href="#" aria-label="YouTube">
+                        <i data-lucide="youtube"></i>
+                    </a>
+                    <a class="social-btn" href="#" aria-label="TikTok">
+                        <i data-lucide="music-2"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Plataforma</h4>
+                <ul>
+                    <li><a href="#"><i data-lucide="credit-card" class="icon-xs"></i> Planes y precios</a></li>
+                    <li><a href="#"><i data-lucide="smartphone" class="icon-xs"></i> Descargar app</a></li>
+                    <li><a href="#"><i data-lucide="tv" class="icon-xs"></i> Smart TV</a></li>
+                    <li><a href="#"><i data-lucide="monitor" class="icon-xs"></i> Dispositivos</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contenido</h4>
+                <ul>
+                    <li><a href="#"><i data-lucide="film" class="icon-xs"></i> Películas</a></li>
+                    <li><a href="#"><i data-lucide="tv-2" class="icon-xs"></i> Series</a></li>
+                    <li><a href="#"><i data-lucide="camera" class="icon-xs"></i> Documentales</a></li>
+                    <li><a href="#"><i data-lucide="star" class="icon-xs"></i> Originales</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#"><i data-lucide="help-circle" class="icon-xs"></i> Ayuda</a></li>
+                    <li><a href="#"><i data-lucide="message-circle" class="icon-xs"></i> Contacto</a></li>
+                    <li><a href="#"><i data-lucide="shield" class="icon-xs"></i> Privacidad</a></li>
+                    <li><a href="#"><i data-lucide="file-text" class="icon-xs"></i> Términos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 <span>FELIXCINE</span>. Todos los derechos reservados.</p>
+            <p>Hecho con <i data-lucide="heart" class="icon-xs" style="color:#EC4899"></i> por <span>Felipe Patiño -
+                    Desarrollador Frontend.</span></p>
+        </div>
+    </footer>
+
+    <!-- ─── SCRIPTS ─── -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/lucide@0.471.1/dist/umd/lucide.js"></script>
+    <script>
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+        }
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/media.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
